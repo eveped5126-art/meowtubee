@@ -1,0 +1,112 @@
+﻿body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+
+.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: red;
+  color: white;
+  padding: 10px;
+  flex-wrap: wrap;
+}
+
+
+header input {
+  padding: 5px;
+  width: 200px;
+}
+
+
+.container {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+
+.video-section {
+  flex: 3;
+}
+
+
+video {
+  width: 100%;
+  border-radius: 10px;
+}
+
+
+.sidebar {
+  flex: 1;
+}
+
+
+.video-item {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  cursor: pointer;
+}
+
+
+.video-item:hover {
+  background-color: #eee;
+}
+
+
+.like-section {
+  margin: 10px 0;
+}
+
+
+.comments input {
+  width: 70%;
+  padding: 5px;
+}
+
+
+.comments ul {
+  list-style: none;
+  padding: 0;
+}
+
+
+.login-screen {
+  text-align: center;
+  margin-top: 100px;
+}
+
+
+.login-screen input {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+}
+
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+
+  header input {
+    width: 100%;
+  }
+}

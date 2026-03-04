@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <title>MyVideo Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- LOGIN SCREEN -->
+<div id="loginScreen" class="login-screen">
+  <h2>Login</h2>
+  <input type="text" id="username" placeholder="Enter username">
+  <input type="password" id="password" placeholder="Enter password">
+  <button onclick="login()">Login</button>
+</div>
+
+
+<!-- MAIN APP -->
+<div id="app" style="display:none;">
+
+
+  <header>
+    <h1>MyVideo</h1>
+
+
+    <input type="text" id="searchInput" placeholder="Search videos..." onkeyup="searchVideos()">
+
+
+    <div>
+      <button onclick="toggleDarkMode()">🌙</button>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </header>
+
+
+  <div class="container">
+
+
+    <!-- Video Section -->
+    <div class="video-section">
+      <video id="mainVideo" controls>
+        <source src="videos/video1.mp4" type="video/mp4">
+      </video>
+
+
+      <h2 id="videoTitle">Sample Video 1</h2>
+
+
+      <div class="like-section">
+        <button onclick="likeVideo()">👍 Like</button>
+        <span id="likeCount">0</span>
+      </div>
+
+
+      <!-- Comments -->
+      <div class="comments">
+        <h3>Comments</h3>
+        <input type="text" id="commentInput" placeholder="Add a comment">
+        <button onclick="addComment()">Post</button>
+        <ul id="commentList"></ul>
+      </div>
+    </div>
+
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="videoList">
+
+
+      <div class="video-item" data-title="Sample Video 1"
+        onclick="changeVideo('videos/video1.mp4','Sample Video 1')">
+        <p>Sample Video 1</p>
+      </div>
+
+
+      <div class="video-item" data-title="Travel Vlog"
+        onclick="changeVideo('videos/video2.mp4','Travel Vlog')">
+        <p>Travel Vlog</p>
+      </div>
+
+
+    </div>
+  </div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
